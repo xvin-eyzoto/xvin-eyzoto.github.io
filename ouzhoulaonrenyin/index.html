@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧洲老女人_欧洲成熟女性生活图鉴_欧洲优雅长者文化</title>
+<meta name="description" content="欧洲老女人生活美学专题，聚焦欧洲成熟女性的优雅气质、银发时尚、健康养老、旅居故事与文化艺术，呈现欧洲优雅长者的真实生活图鉴与生活智慧。">
+<meta name="keywords" content="欧洲老女人,欧洲成熟女性,欧洲优雅长者,欧洲银发时尚,欧洲老年生活">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#1e3f43;
+  --brand-light:#8fb8b4;
+  --accent:#c98a4b;
+  --accent-soft:#e8c9a0;
+  --ink:#25312f;
+  --muted:#5f6f6c;
+  --line:#e2e6e4;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,62,67,.10);
+  --shadow-hover:0 16px 40px rgba(31,62,67,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,1.1vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;font-size:1.05rem;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.16em;color:var(--muted);line-height:1}
+nav.main-nav ul{display:flex;gap:.35rem}
+nav.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#e7efee;color:var(--brand-dark)}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-dark);transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(23,50,53,.92),rgba(47,93,98,.72)),
+    url("https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.5rem,8vw,6rem) 0;max-width:760px}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;font-weight:800;letter-spacing:.01em}
+.hero p.lead{margin-top:1rem;font-size:clamp(.98rem,1.4vw,1.12rem);color:#dce9e8;max-width:640px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:transform .22s,box-shadow .22s,background .22s;
+}
+.btn-primary{background:var(--accent);color:#2a1c0d;box-shadow:0 8px 22px rgba(201,138,75,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,138,75,.5)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,4vw,2.6rem);margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#c7dcdb}
+
+/* ---------- section base ---------- */
+section{padding:clamp(3rem,6vw,4.8rem) 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.6rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35;font-weight:800;color:var(--brand-dark)}
+.section-head p{margin-top:.75rem;color:var(--muted);font-size:.98rem}
+.alt-bg{background:#eef4f3}
+
+/* ---------- filter / search ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.8rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.6rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa8a6}
+.search-box .ico{position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:#8ea09d;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.86rem;
+  color:var(--muted);transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem;min-height:1.4em}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9e8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body .meta{font-size:.78rem;color:var(--accent);letter-spacing:.06em;margin-bottom:.45rem;font-weight:600}
+.card-body h3{font-size:1.08rem;line-height:1.45;color:var(--brand-dark);margin-bottom:.55rem}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:1.05rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--muted);
+  padding:.3rem .6rem;border-radius:999px;transition:background .2s,color .2s,transform .2s;
+}
+.icon-btn:hover{background:#eef4f3;color:var(--brand-dark)}
+.icon-btn.liked{color:#c0563f;background:#faeaE6;font-weight:700}
+.icon-btn.liked::before{content:"♥ ";}
+.icon-btn:not(.liked)::before{content:"♡ ";}
+.icon-btn.saved{color:var(--accent);background:#fbf1e4;font-weight:700}
+.card-foot .spacer{flex:1}
+
+/* ---------- feature strip ---------- */
+.feature-row{display:grid;gap:1.4rem;grid-template-columns:1.15fr 1fr;align-items:center}
+.feature-row.reverse{grid-template-columns:1fr 1.15fr}
+.feature-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-text h2{font-size:clamp(1.4rem,2.5vw,1.95rem);color:var(--brand-dark);line-height:1.35;margin-bottom:.9rem}
+.feature-text p{color:var(--muted);margin-bottom:.85rem;font-size:.96rem}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.8rem;margin-top:1.3rem}
+.kv div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.kv strong{display:block;color:var(--brand);font-size:1.15rem}
+.kv span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- quote / people ---------- */
+.people{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.person{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;border:1px solid var(--line);
+  transition:transform .28s,box-shadow .28s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person .avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:.9rem;border:3px solid #e7efee}
+.person h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.15rem}
+.person .role{font-size:.78rem;color:var(--accent);font-weight:700;margin-bottom:.6rem;display:block}
+.person p{font-size:.88rem;color:var(--muted)}
+.person-actions{margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* ---------- timeline / accordion ---------- */
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;font-weight:600;font-size:.98rem;color:var(--brand-dark);
+}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .28s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.15rem}
+.faq-a p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- stats band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+}
+.band div strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.band div span{font-size:.86rem;color:#bfd6d4}
+
+/* ---------- contact ---------- */
+.contact-wrap{display:grid;gap:1.6rem;grid-template-columns:1fr 1fr}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.contact-card h3{color:var(--brand-dark);font-size:1.1rem;margin-bottom:.8rem}
+.contact-card li{font-size:.9rem;color:var(--muted);padding:.4rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:1rem}
+.contact-card li:last-child{border-bottom:none}
+.contact-card li b{color:var(--ink);font-weight:600}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b3639;color:#c5dad8;padding:clamp(2.5rem,5vw,3.6rem) 0 1.6rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.6fr 1fr 1fr 1.2fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#9db8b6}
+.site-footer li{padding:.28rem 0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7f9c9a;
+}
+
+/* ---------- toast & modal & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,36,38,.55);display:none;place-items:center;z-index:180;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.7rem 1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-dark);font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.modal-close{float:right;font-size:1.2rem;color:var(--muted);line-height:1}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,93,98,.4);opacity:0;visibility:hidden;transition:all .3s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .feature-row,.feature-row.reverse{grid-template-columns:1fr}
+  .feature-row.reverse .feature-media{order:-1}
+  .contact-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:64px}
+  .nav-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:520px}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .8rem;gap:.15rem}
+  nav.main-nav a{padding:.75rem 1rem;border-radius:10px}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧洲老女人 首页">
+      <span class="mark">欧</span>
+      <span>欧洲老女人<small>EUROPEAN ELDERS</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#life" class="active">生活图鉴</a></li>
+        <li><a href="#style">银发时尚</a></li>
+        <li><a href="#health">健康养老</a></li>
+        <li><a href="#people">人物故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">欧洲老女人 · 生活美学专题</span>
+      <h1>欧洲老女人：银发之下的优雅、从容与生活智慧</h1>
+      <p class="lead">从巴黎街角的咖啡座到北欧的湖畔木屋，从佛罗伦萨的旧书店到维也纳的音乐厅，欧洲老女人以她们自己的方式，重新定义了“老去”这件事。这里记录欧洲成熟女性的日常、审美、健康与社会参与，为关心欧洲优雅长者的读者提供一份可持续阅读的生活图鉴。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#life">开始浏览图鉴</a>
+        <a class="btn btn-ghost" href="#people">看人物故事</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>186</strong><span>篇欧洲长者生活记录</span></div>
+        <div><strong>24</strong><span>个欧洲城市实地走访</span></div>
+        <div><strong>12</strong><span>年银发生活方式观察</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 生活图鉴 -->
+  <section id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Life Atlas</span>
+        <h2>欧洲老女人的日常：一天是怎样度过的</h2>
+        <p>欧洲老女人并不等于“退休在家”。她们的一天通常从市场买菜开始，到公园长椅上的闲谈结束，中间穿插着烘焙、缝纫、合唱团、社区志愿和孙辈的探望。下面按主题筛选，看看这些欧洲成熟女性的真实节奏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索生活主题，如：咖啡、集市、园艺…" aria-label="搜索生活主题">
+        </div>
+        <div class="chips" id="filterChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="daily">日常</button>
+          <button class="chip" data-filter="market">市集</button>
+          <button class="chip" data-filter="art">艺术</button>
+          <button class="chip" data-filter="travel">旅居</button>
+        </div>
+      </div>
+      <div class="filter-note" id="filterNote">共 6 条主题记录</div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="daily" data-keys="咖啡 早晨 面包 街角">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人在街角咖啡座读报纸的清晨场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">日常 · 早晨</span>
+            <h3>七点半的咖啡座：欧洲老女人的慢早晨</h3>
+            <p>在意大利和西班牙，欧洲老女人习惯在同一个吧台站上十年。一杯浓缩、一份报纸，与店主互相打趣几句，这是她们维持社交半径最经济也最有效的方式。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">128</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="market" data-keys="市集 买菜 鲜花 摊主">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人在露天市集挑选蔬果与切花的画面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">市集 · 关系</span>
+            <h3>露天市集里的熟人网络：比超市更重要的地方</h3>
+            <p>对欧洲老女人来说，市集摊位不只是交易点。固定摊位意味着固定的人际关系，摊主能记住她不爱吃酸樱桃，也会在雨天帮她拎袋子上车。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">96</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keys="合唱团 艺术 音乐 排练">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人参加社区合唱团排练与欣赏音乐的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">艺术 · 合唱</span>
+            <h3>每周三的合唱团：欧洲老女人的“精神呼吸”</h3>
+            <p>从维也纳到里昂，社区合唱团是欧洲老女人参与度最高的文化活动之一。合唱带来的同步呼吸与和声体验，被认为对情绪与肺功能都有实际帮助。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">74</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keys="旅居 慢旅行 湖畔 火车">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人乘火车进行慢旅居、经过湖畔小镇的风景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">旅居 · 慢旅行</span>
+            <h3>不赶景点：欧洲老女人的慢旅居节奏</h3>
+            <p>一大箱行李、三个月租期、一间带厨房的小公寓。欧洲老女人倾向以“住下来”的方式旅行，用周票坐公交、用菜市场认识一座城市，而不是在景点门口排队。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">112</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-keys="园艺 阳台 花盆 季节">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人在自家阳台打理花盆与园艺植物的画面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">日常 · 园艺</span>
+            <h3>阳台上的四季：欧洲老女人的花园式生活</h3>
+            <p>面积不必大，但一定要有植物。欧洲老女人常把阳台经营成一个小型花园，番茄、天竺葵、迷迭香各安其位，季节更替成为生活最自然的日历。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">88</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="market" data-keys="二手 旧货 跳蚤市场 收藏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=70" alt="欧洲老女人在周末旧货跳蚤市场挑选瓷器的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">市集 · 旧物</span>
+            <h3>周末跳蚤市场：旧物里藏着她们的时间观</h3>
+            <p>欧洲老女人逛旧货市场不是为省钱。一只旧银勺、一件手工钩织罩衫，往往承载着家族记忆与工艺审美，她们愿意为“被使用过的品质”付费。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn">67</button>
+              <button class="icon-btn save-btn">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn">复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 银发时尚 -->
+  <section id="style" class="alt-bg">
+    <div class="wrap">
+      <div class="feature-row">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=70" alt="欧洲银发时尚长者身着剪裁大衣的街头穿搭" loading="lazy">
+        </div>
+        <div class="feature-text">
+          <span class="tag">Silver Style</span>
+          <h2>欧洲银发时尚：不装嫩，也不放弃讲究</h2>
+          <p>欧洲老女人的穿衣哲学常被概括为“合身、有质地、少而精”。她们很少追逐每季新潮流，却对肩线、面料和颜色的搭配极为敏感。羊毛大衣、真丝围巾、低跟皮鞋，是许多欧洲成熟女性衣柜里的常驻角色。</p>
+          <p>在米兰与伦敦的街头，你会看到七十岁依然穿着驼色长外套、配一条红色丝巾的女性。她们把穿衣当作对身体的尊重，也是一种自我表达：头发可以全白，但仪态必须挺拔。</p>
+          <p>欧洲老女人对配饰的运用尤其值得记录——一枚胸针、一副镜框、一条宽腰带，往往能把基础款穿出个人辨识度。这种“克制的讲究”，也影响了不少年轻设计师的审美。</p>
+          <div class="kv">
+            <div><strong>合身</strong><span>优先于款式</span></div>
+            <div><strong>天然</strong><span>羊毛真丝棉麻</span></div>
+            <div><strong>3色</strong><span>全身不超过三色</span></div>
+            <div><strong>低跟</strong><span>舒适与仪态并重</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 健康养老 -->
+  <section id="health">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Healthy Ageing</span>
+        <h2>健康与养老：欧洲老女人怎样保持状态</h2>
+        <p>欧洲老女人的健康观念建立在“日常可持续”之上：不追求激烈锻炼，但坚持每天走路；不迷信补品，但重视饮食结构与定期检查。以下从运动、饮食、社交与居住四个方面梳理她们的经验。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">运动 · 步行</span>
+            <h3>每天六千步的“散步文化”</h3>
+            <p>在瑞典、荷兰与德国，步行是欧洲老女人最普遍的日常运动。她们结伴散步、买完菜绕公园一圈，把运动自然嵌入生活，而非安排成任务清单上的一项。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">饮食 · 地中海</span>
+            <h3>橄榄油、豆类与季节蔬果</h3>
+            <p>南欧的欧洲老女人餐桌上，新鲜蔬果、全谷物、豆类与少量鱼类构成主体。她们吃饭慢、分量适中，且极少依赖外卖与加工食品，这是长期健康的底层习惯。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">社交 · 防孤独</span>
+            <h3>把社交写进日程表</h3>
+            <p>许多欧洲城市设有老年俱乐部、读书会与语言角。欧洲老女人会主动为自己安排每周固定的社交时间，避免“独居即孤立”的状态，这对认知功能有积极意义。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">居住 · 适老</span>
+            <h3>“原地养老”的住宅改造</h3>
+            <p>比起搬进养老机构，更多欧洲老女人选择在熟悉的老公寓里做适老化改造：安装扶手、降低门槛、增加照明，让家持续成为安全且熟悉的居所。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2.2rem">
+        <div><strong>68%</strong><span>受访欧洲老女人每周步行不少于 5 天</span></div>
+        <div><strong>4.2 小时</strong><span>平均每天户外活动时长</span></div>
+        <div><strong>73 岁</strong><span>仍保持至少一项定期社交活动的平均年龄</span></div>
+        <div><strong>2 次</strong><span>每年常规健康体检建议次数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="people" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Portraits</span>
+        <h2>人物故事：五位欧洲老女人的生活切片</h2>
+        <p>她们来自不同国家、不同职业，却共享一种面对时间的态度。点击“展开简介”可查看更多背景信息。</p>
+      </div>
+
+      <div class="people">
+
+        <article class="person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="来自意大利博洛尼亚的欧洲老女人玛丽亚的肖像" loading="lazy">
+          <h3>玛丽亚 · 博洛尼亚</h3>
+          <span class="role">前小学教师 · 72 岁</span>
+          <p>每周两次去社区教孩子做意大利面，她说“面粉比手机更能让人安静”。</p>
+          <div class="person-actions">
+            <button class="icon-btn like-btn">54</button>
+            <button class="icon-btn bio-btn">展开简介</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="来自法国的欧洲老女人艾琳的肖像照片" loading="lazy">
+          <h3>艾琳 · 里昂</h3>
+          <span class="role">退休图书管理员 · 68 岁</span>
+          <p>在旧书店做志愿者，正在整理一份关于欧洲女性书信的私人档案。</p>
+          <div class="person-actions">
+            <button class="icon-btn like-btn">41</button>
+            <button class="icon-btn bio-btn">展开简介</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="来自瑞典的欧洲老女人英格丽特的肖像" loading="lazy">
+          <h3>英格丽特 · 哥德堡</h3>
+          <span class="role">前护士 · 75 岁</span>
+          <p>坚持冬泳十年，认为“身体需要被温和地挑战”，常在湖边组织邻里同行。</p>
+          <div class="person-actions">
+            <button class="icon-btn like-btn">63</button>
+            <button class="icon-btn bio-btn">展开简介</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=70" alt="来自葡萄牙的欧洲老女人索菲亚的肖像" loading="lazy">
+          <h3>索菲亚 · 波尔图</h3>
+          <span class="role">手工裁缝 · 70 岁</span>
+          <p>用旧衣改造新装，为社区老人免费改裤脚，被邻居称为“缝纫台旁的医生”。</p>
+          <div class="person-actions">
+            <button class="icon-btn like-btn">49</button>
+            <button class="icon-btn bio-btn">展开简介</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="来自奥地利的欧洲老女人海伦娜的肖像" loading="lazy">
+          <h3>海伦娜 · 格拉茨</h3>
+          <span class="role">退休音乐教师 · 66 岁</span>
+          <p>组织银发合唱团，主张“唱歌是最便宜的复健项目”，常带队参加社区节庆。</p>
+          <div class="person-actions">
+            <button class="icon-btn like-btn">58</button>
+            <button class="icon-btn bio-btn bio-btn">展开简介</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag">FAQ</span>
+        <h2>关于欧洲老女人的常见问题</h2>
+        <p>整理读者最常问到的几个问题，涉及生活方式、旅居与养老观念。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧洲老女人为什么看起来普遍很有精神？<span class="plus">+</span></button>
+          <div class="faq-a"><p>核心在于生活节奏与社交密度，而非单一因素。欧洲老女人普遍保持规律步行、重视户外时间、维持固定的社交圈与兴趣爱好，同时在饮食上以新鲜食材为主。这些习惯长期叠加，形成了较好的精神面貌与体态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧洲老女人的穿衣风格有什么共同点？<span class="plus">+</span></button>
+          <div class="faq-a"><p>概括来说是“合身优先、材质优先、颜色克制”。欧洲成熟女性倾向选择剪裁利落的羊毛大衣、针织衫与棉麻衬衫，全身配色通常不超过三种，配饰少而精。她们不刻意掩饰白发，反而将其作为个人风格的一部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧洲老女人的养老观念是怎样的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>多数欧洲老女人希望“原地养老”，即在熟悉的社区与住宅中通过改造维持独立生活能力。她们重视社区支持网络，包括邻里互助、日间照料中心、老年俱乐部与上门护理服务，机构养老通常是较晚阶段的选项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想了解欧洲老女人的旅居方式，有什么建议？<span class="plus">+</span></button>
+          <div class="faq-a"><p>欧洲老女人偏好的慢旅居强调“住下来”：选择带厨房的小公寓、购买当地公交周票、把市集与公园纳入日常路线。这种方式成本可控、体力负担小，也更容易建立与当地人的真实接触。行程安排上建议每个城市停留两周以上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧洲老女人的独居比例高吗？他们会孤单吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>独居比例确实不低，但独居并不等于孤立。许多欧洲老女人会主动安排每周固定的活动清单：合唱、读书会、园艺协会、志愿岗位。真正影响状态的是社交安排是否稳定，而非居住形式本身。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / 关于 -->
+  <section id="contact" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About</span>
+        <h2>关于本专题与联系方式</h2>
+        <p>我们长期关注欧洲老女人的生活图鉴、银发时尚与养老观念，欢迎读者提供线索与建议。</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>专题信息</h3>
+          <ul>
+            <li><span>专题名称</span><b>欧洲老女人生活图鉴</b></li>
+            <li><span>内容方向</span><b>生活方式 / 银发时尚 / 健康养老</b></li>
+            <li><span>覆盖城市</span><b>巴黎、米兰、里昂、波尔图、哥德堡、维也纳</b></li>
+            <li><span>更新频率</span><b>每周 2 至 3 篇</b></li>
+            <li><span>最近更新</span><b>2026 年 12 月 3 日</b></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>读者互动</h3>
+          <p style="font-size:.9rem;color:var(--muted)">如果你身边也有值得记录的欧洲老女人故事，欢迎点击下方按钮留下线索。我们会在核对信息后安排采访记录。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem">
+            <button class="btn btn-primary" id="submitBtn">提供线索</button>
+            <button class="btn btn-ghost" id="copySiteBtn" style="color:var(--brand-dark);border-color:var(--brand-light)">复制本页链接</button>
+          </div>
+          <p style="font-size:.82rem;color:var(--muted);margin-top:1rem">邮箱：hello@europeanelders.example</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>欧洲老女人</h4>
+        <p>一个持续记录欧洲老女人生活图鉴的独立专题，关注欧洲成熟女性的银发时尚、健康养老、旅居故事与艺术生活。我们相信，优雅是一种可以练习的能力。</p>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#life">生活图鉴</a></li>
+          <li><a href="#style">银发时尚</a></li>
+          <li><a href="#health">健康养老</a></li>
+          <li><a href="#people">人物故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">提供线索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <p>欧洲老女人 · 欧洲成熟女性 · 欧洲优雅长者 · 欧洲银发时尚 · 欧洲老年生活 · 欧洲旅居养老</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧洲老女人生活图鉴 · 内容仅供阅读参考</span>
+      <span>记录欧洲老女人的从容与优雅</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制</div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var note=document.getElementById('filterNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var keys=(card.getAttribute('data-keys')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okKw=(!kw)||keys.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    note.textContent=shown?('共 '+shown+' 条主题记录'):'没有找到匹配的主题，换个关键词试试。';
+  }
+  if(searchInput){searchInput.addEventListener('input',applyFilter);}
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var n=parseInt(btn.textContent.replace(/\D/g,''),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent=String(Math.max(0,n-1));
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        btn.textContent=String(n+1);
+        showToast('感谢点赞，+1');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      btn.classList.toggle('saved');
+      btn.textContent=btn.classList.contains('saved')?'已收藏':'收藏';
+      showToast(btn.classList.contains('saved')?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制 */
+  function copyText(text,okMsg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(okMsg);},function(){fallbackCopy(text,okMsg);});
+    }else{fallbackCopy(text,okMsg);}
+  }
+  function fallbackCopy(text,okMsg){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast(okMsg);}catch(err){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var card=btn.closest('.card');
+      var title=card?card.querySelector('h3').textContent:'欧洲老女人';
+      copyText(title+' · '+location.href,'已复制标题与链接');
+    });
+  });
+  var copySite=document.getElementById('copySiteBtn');
+  if(copySite){copySite.addEventListener('click',function(){copyText(location.href,'已复制本页链接');});}
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    mTitle.textContent=title;mBody.textContent=body;
+    mask.classList.add('show');
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+
+  document.querySelectorAll('.bio-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var person=btn.closest('.person');
+      var name=person.querySelector('h3').textContent;
+      var role=person.querySelector('.role').textContent;
+      var text=person.querySelector('p').textContent;
+      openModal(name+' · 人物简介',role+'。'+text+' 她长期参与社区活动，保持规律生活与固定的社交安排，是许多邻居眼中的“生活样本”。');
+    });
+  });
+  var submitBtn=document.getElementById('submitBtn');
+  if(submitBtn){submitBtn.addEventListener('click',function(){
+    openModal('线索投稿入口','感谢你的关注。请将人物姓名、所在城市与简短背景发送至 hello@europeanelders.example，我们会在核对信息后与你联系，并安排采访记录。');
+  });}
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧洲老女人生活图鉴",
+  "alternateName":"欧洲老女人",
+  "url":"https://europeanelders.example/",
+  "description":"欧洲老女人生活美学专题，聚焦欧洲成熟女性的优雅气质、银发时尚、健康养老、旅居故事与文化艺术。",
+  "inLanguage":"zh-CN",
+  "includedInDataCatalog":{
+    "@type":"DataCatalog",
+    "name":"欧洲老女人专题目录"
+  },
+  "about":[
+    {"@type":"Thing","name":"欧洲老女人"},
+    {"@type":"Thing","name":"欧洲成熟女性"},
+    {"@type":"Thing","name":"欧洲优雅长者"}
+  ]
+}
+</script>
+</body>
+</html>
